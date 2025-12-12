@@ -2,15 +2,15 @@
    CSS Variables - Color Palette
    =================================== */
 :root {
-    --primary-color: #0f0f0f;      /* Negro */
-    --secondary-color: #0ca8f0;    /* Azul brillante */
-    --accent-color: #161515;       /* Rojo para CTAs */
-    --text-dark: #111111;
-    --text-light: #f8f8f1;
-    --bg-light: #f7fafcfa;
-    --bg-subtle: #f4f4f4;          /* Gris claro sutil */
-    --bg-green-soft: #20cf20;      /* Verde suave de fondo */
-    --success-color: #080808;      /* Verde para agropecuaria */
+    --primary-color: #1e3a8a;      /* Azul marino profesional */
+    --secondary-color: #3b82f6;    /* Azul corporativo */
+    --accent-color: #dc2626;       /* Rojo elegante para CTAs */
+    --text-dark: #1f2937;          /* Gris oscuro profesional */
+    --text-light: #ffffff;         /* Blanco puro */
+    --bg-light: #f8fafc;           /* Gris muy claro */
+    --bg-subtle: #e2e8f0;          /* Gris claro profesional */
+    --bg-hero: #0f172a;            /* Azul muy oscuro para hero */
+    --success-color: #059669;      /* Verde profesional para agropecuaria */
 }
 
 /* ===================================
@@ -33,7 +33,7 @@ body {
     font-size: 16px;
     line-height: 1.6;
     color: var(--text-dark);
-    background-color: var(--bg-green-soft);
+    background-color: var(--bg-light);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -74,16 +74,38 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/hero-bg.svg') center/cover no-repeat;
+    background: linear-gradient(135deg, var(--bg-hero) 0%, var(--primary-color) 50%, #1e40af 100%);
     background-attachment: scroll; /* Better performance on mobile */
     color: var(--text-light);
     text-align: center;
     padding: 80px 20px 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 2px, transparent 2px),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 60px 60px, 40px 40px;
+    background-position: 0 0, 30px 30px;
+    pointer-events: none;
 }
 
 .hero-content {
     max-width: 900px;
     margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 #hero h1 {
@@ -109,7 +131,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-logo {
-    max-width: 200px;
+    max-width: 400px;
     height: auto;
     margin: 0 auto 2rem auto;
     display: block;
@@ -154,6 +176,8 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--bg-subtle);
     display: block;
     width: 100%;
+    max-width: 100%;
+    border: none;
 }
 
 #programas .card-title {
@@ -710,6 +734,27 @@ a, button, input, textarea, select {
    =================================== */
 #admision {
     padding: 80px 0;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+#admision::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(45deg, rgba(255, 255, 255, 0.1) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255, 255, 255, 0.1) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.1) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.1) 75%);
+    background-size: 30px 30px;
+    background-position: 0 0, 0 15px, 15px -15px, -15px 0px;
+    pointer-events: none;
+    opacity: 0.3;
 }
 
 .admission-info {
@@ -768,17 +813,271 @@ a, button, input, textarea, select {
     background-color: var(--secondary-color);
     border-color: var(--secondary-color);
     color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
 }
 
 .btn-primary:hover,
 .btn-primary:focus {
-    background-color: #0891d1;
-    border-color: #0891d1;
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
     color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(30, 58, 138, 0.4);
+}
+
+.btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+    transition: all 0.3s ease;
 }
 
 .btn-outline-light:hover {
     background-color: white;
     border-color: white;
     color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(255, 255, 255, 0.3);
+}
+/* ===================================
+   Centrado mejorado para todas las secciones
+   =================================== */
+
+/* Asegurar centrado perfecto en todas las secciones */
+section {
+    text-align: center;
+}
+
+section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Centrado específico para títulos de sección */
+section h2 {
+    text-align: center;
+    margin: 0 auto 3rem auto;
+    max-width: 800px;
+}
+
+/* Centrado para contenido de cards */
+.card {
+    text-align: left; /* Las cards mantienen texto alineado a la izquierda para legibilidad */
+}
+
+.card-title {
+    text-align: center;
+}
+
+/* Centrado para testimonios */
+.testimonial-card {
+    text-align: center;
+}
+
+/* Centrado para elementos de ventajas */
+.advantage-card {
+    text-align: center;
+}
+
+/* Centrado para información de contacto */
+.contact-info {
+    text-align: left; /* Información de contacto mejor alineada a la izquierda */
+}
+
+/* Centrado para formulario */
+.contact-form {
+    text-align: left; /* Formularios mejor alineados a la izquierda */
+}
+
+/* Centrado para footer */
+footer {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    footer .footer-content {
+        text-align: left; /* En desktop, footer alineado a la izquierda */
+    }
+}
+
+/* Centrado perfecto para botones */
+.btn {
+    display: inline-block;
+    text-align: center;
+}
+
+/* Centrado para estadísticas */
+.stat-item {
+    text-align: center;
+}
+
+/* Centrado para iconos de características */
+.feature-item {
+    text-align: left;
+}
+
+@media (max-width: 767px) {
+    .feature-item {
+        text-align: center;
+    }
+}
+/* ===================================
+   Survey Section
+   =================================== */
+#encuesta {
+    padding: 80px 0;
+}
+
+.survey-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.survey-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Rating styles */
+.rating-group .form-check {
+    margin-bottom: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.rating-group .form-check:hover {
+    background-color: rgba(59, 130, 246, 0.05);
+}
+
+.rating-group .form-check-input:checked + .form-check-label {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.rating-stars {
+    font-size: 1.1rem;
+    margin-right: 0.5rem;
+}
+
+/* Program options styles */
+.program-options .form-check {
+    margin-bottom: 0.75rem;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.program-options .form-check:hover {
+    border-color: var(--secondary-color);
+    background-color: rgba(59, 130, 246, 0.05);
+}
+
+.program-options .form-check-input:checked + .form-check-label {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.program-options .form-check-input:checked {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.program-icon {
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+}
+
+/* Recommendation styles */
+.recommendation-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.recommendation-group .form-check {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.recommendation-group .form-check:hover {
+    border-color: var(--secondary-color);
+    background-color: rgba(59, 130, 246, 0.05);
+}
+
+.recommendation-group .form-check-input:checked + .form-check-label {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.rec-emoji {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Form elements */
+.survey-card .form-label {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.survey-card .form-control,
+.survey-card .form-select {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.survey-card .form-control:focus,
+.survey-card .form-select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+}
+
+/* Survey button */
+.survey-card .btn-primary {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.survey-card .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+    .recommendation-group {
+        flex-direction: column;
+    }
+    
+    .recommendation-group .form-check {
+        min-width: auto;
+    }
+    
+    .program-options .form-check,
+    .rating-group .form-check {
+        padding: 0.5rem;
+    }
+    
+    .rec-emoji {
+        font-size: 1.2rem;
+    }
 }
