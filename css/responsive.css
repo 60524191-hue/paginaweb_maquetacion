@@ -1,0 +1,917 @@
+/* ===================================
+   Responsive Design - Mobile First
+   =================================== */
+
+/* Base styles are for mobile (< 768px) */
+/* All base styles are defined in styles.css */
+
+/* ===================================
+   Tablet - 768px to 1024px
+   =================================== */
+@media (min-width: 768px) and (max-width: 1023px) {
+    body {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    
+    /* Typography scaling for tablet */
+    h1 {
+        font-size: 2.25rem;
+    }
+    
+    h2 {
+        font-size: 1.875rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    /* Navigation adjustments for tablet */
+    .navbar-nav {
+        gap: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+    
+    /* Hero section adjustments */
+    #hero {
+        padding: 100px 30px 50px;
+        /* Re-enable fixed background on larger screens for better visual effect */
+        background-attachment: fixed;
+    }
+    
+    .hero-logo {
+        max-width: 160px;
+        margin-bottom: 1.75rem;
+    }
+    
+    #hero h1 {
+        font-size: 2.75rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    #hero h2 {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    #hero .btn {
+        font-size: 1rem;
+        padding: 12px 35px;
+    }
+    
+    /* Programs section adjustments */
+    #programas {
+        padding: 60px 0;
+    }
+    
+    #programas h2 {
+        font-size: 2.25rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    #programas .card {
+        margin-bottom: 2rem;
+    }
+    
+    #programas .card-img-top {
+        height: 220px;
+    }
+    
+    #programas .card-title {
+        font-size: 1.5rem;
+    }
+    
+    /* Contact section adjustments */
+    #contacto {
+        padding: 60px 0;
+    }
+    
+    #contacto h2 {
+        font-size: 2.25rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .contact-grid {
+        gap: 2.5rem;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .contact-info {
+        padding: 1.75rem;
+    }
+    
+    .contact-icon {
+        width: 45px;
+        height: 45px;
+    }
+    
+    /* Footer adjustments */
+    footer {
+        padding: 2.5rem 0 1rem;
+    }
+    
+    .footer-content {
+        gap: 1.5rem;
+    }
+}
+
+/* ===================================
+   Desktop - 1024px and up
+   =================================== */
+@media (min-width: 1024px) {
+    body {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+    
+    /* Typography scaling for desktop */
+    h1 {
+        font-size: 2.75rem;
+    }
+    
+    h2 {
+        font-size: 2.25rem;
+    }
+    
+    h3 {
+        font-size: 1.75rem;
+    }
+    
+    /* Navigation adjustments for desktop */
+    .navbar {
+        padding: 0.75rem 0;
+    }
+    
+    .navbar-nav {
+        gap: 2rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .nav-link {
+        font-size: 1rem;
+        padding: 0.5rem 1rem !important;
+    }
+    
+    /* Hero section adjustments */
+    #hero {
+        padding: 120px 40px 60px;
+        /* Fixed background attachment for desktop performance */
+        background-attachment: fixed;
+    }
+    
+    .hero-logo {
+        max-width: 200px;
+        margin-bottom: 2rem;
+    }
+    
+    #hero h1 {
+        font-size: 3.25rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    #hero h2 {
+        font-size: 1.75rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    #hero .btn {
+        font-size: 1.1rem;
+        padding: 14px 45px;
+    }
+    
+    /* Programs section adjustments */
+    #programas {
+        padding: 80px 0;
+    }
+    
+    #programas h2 {
+        font-size: 2.5rem;
+        margin-bottom: 3rem;
+    }
+    
+    #programas .card {
+        margin-bottom: 0;
+        transition: all 0.3s ease;
+    }
+    
+    #programas .card:hover {
+        transform: translateY(-8px);
+    }
+    
+    #programas .card-img-top {
+        height: 280px;
+    }
+    
+    #programas .card-title {
+        font-size: 1.75rem;
+    }
+    
+    #programas .card-text {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    #programas .benefits-list li {
+        font-size: 0.95rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    /* Contact section adjustments */
+    #contacto {
+        padding: 80px 0;
+    }
+    
+    #contacto h2 {
+        font-size: 2.5rem;
+        margin-bottom: 3rem;
+    }
+    
+    .contact-grid {
+        gap: 4rem;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+    
+    .contact-form h3,
+    .contact-info h3 {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .contact-form .form-control {
+        font-size: 1rem;
+        padding: 14px 18px;
+    }
+    
+    .contact-form .btn {
+        font-size: 1.1rem;
+        padding: 14px 0;
+    }
+    
+    .contact-info {
+        padding: 2rem;
+    }
+    
+    .contact-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .contact-details h4 {
+        font-size: 1.2rem;
+    }
+    
+    .contact-details p {
+        font-size: 1rem;
+    }
+    
+    /* Footer adjustments */
+    footer {
+        padding: 3rem 0 1rem;
+    }
+    
+    .footer-content {
+        gap: 2rem;
+    }
+    
+    .footer-info h4 {
+        font-size: 1.3rem;
+    }
+    
+    .footer-info p {
+        font-size: 1rem;
+    }
+}
+
+/* ===================================
+   Large Desktop - 1280px and up
+   =================================== */
+@media (min-width: 1280px) {
+    body {
+        font-size: 18px;
+    }
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    /* Typography scaling for large desktop */
+    h1 {
+        font-size: 3rem;
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+    }
+    
+    h3 {
+        font-size: 2rem;
+    }
+    
+    /* Navigation adjustments */
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+    
+    .nav-link {
+        font-size: 1.1rem;
+    }
+    
+    /* Hero section adjustments */
+    #hero {
+        padding: 140px 50px 80px;
+        /* Fixed background attachment for large desktop */
+        background-attachment: fixed;
+    }
+    
+    .hero-logo {
+        max-width: 250px;
+        margin-bottom: 2.5rem;
+    }
+    
+    #hero h1 {
+        font-size: 3.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    #hero h2 {
+        font-size: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    #hero .btn {
+        font-size: 1.2rem;
+        padding: 16px 50px;
+    }
+    
+    /* Programs section adjustments */
+    #programas {
+        padding: 100px 0;
+    }
+    
+    #programas h2 {
+        font-size: 2.75rem;
+        margin-bottom: 3.5rem;
+    }
+    
+    #programas .card-img-top {
+        height: 300px;
+    }
+    
+    #programas .card-title {
+        font-size: 2rem;
+    }
+    
+    #programas .card-text {
+        font-size: 1.1rem;
+    }
+    
+    #programas .benefits-list li {
+        font-size: 1rem;
+    }
+    
+    /* Contact section adjustments */
+    #contacto {
+        padding: 100px 0;
+    }
+    
+    #contacto h2 {
+        font-size: 2.75rem;
+        margin-bottom: 3.5rem;
+    }
+    
+    .contact-grid {
+        gap: 5rem;
+    }
+    
+    .contact-form h3,
+    .contact-info h3 {
+        font-size: 2rem;
+    }
+    
+    .contact-form .form-control {
+        font-size: 1.1rem;
+        padding: 16px 20px;
+    }
+    
+    .contact-form .btn {
+        font-size: 1.2rem;
+        padding: 16px 0;
+    }
+    
+    .contact-info {
+        padding: 2.5rem;
+    }
+    
+    .contact-icon {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .contact-details h4 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-details p {
+        font-size: 1.1rem;
+    }
+    
+    /* Footer adjustments */
+    footer {
+        padding: 4rem 0 1.5rem;
+    }
+    
+    .footer-info h4 {
+        font-size: 1.4rem;
+    }
+    
+    .footer-info p {
+        font-size: 1.1rem;
+    }
+}
+
+/* ===================================
+   Mobile-specific adjustments (< 768px)
+   =================================== */
+@media (max-width: 767px) {
+    body {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    
+    /* Typography scaling for mobile */
+    h1 {
+        font-size: 1.75rem;
+        line-height: 1.3;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+    
+    h3 {
+        font-size: 1.25rem;
+        line-height: 1.4;
+    }
+    
+    /* Navigation adjustments for mobile */
+    .navbar {
+        padding: 0.5rem 0;
+    }
+    
+    .navbar-brand {
+        font-size: 0.9rem;
+        line-height: 1.2;
+    }
+    
+    .navbar-toggler {
+        padding: 0.25rem 0.5rem;
+        font-size: 1rem;
+    }
+    
+    .nav-link {
+        padding: 0.75rem 1rem !important;
+        font-size: 1rem;
+    }
+    
+    /* General section padding for mobile */
+    section {
+        padding: 2rem 0;
+    }
+    
+    /* Hero section mobile adjustments */
+    #hero {
+        min-height: 100vh;
+        padding: 100px 15px 40px;
+        background-attachment: scroll; /* Better performance on mobile */
+    }
+    
+    .hero-logo {
+        max-width: 120px;
+        margin-bottom: 1.5rem;
+    }
+    
+    #hero h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+    
+    #hero h2 {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.4;
+    }
+    
+    #hero .btn {
+        font-size: 0.9rem;
+        padding: 10px 25px;
+        margin-top: 0.5rem;
+    }
+    
+    /* Programs section mobile adjustments */
+    #programas {
+        padding: 40px 0;
+    }
+    
+    #programas h2 {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    #programas .card {
+        margin-bottom: 2rem;
+    }
+    
+    #programas .card-img-top {
+        height: 200px;
+    }
+    
+    #programas .card-title {
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    #programas .card-text {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 0.75rem;
+    }
+    
+    #programas h4 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    #programas .benefits-list li {
+        font-size: 0.85rem;
+        margin-bottom: 0.75rem;
+        line-height: 1.4;
+    }
+    
+    #programas .benefits-list svg {
+        width: 16px;
+        height: 16px;
+        margin-right: 8px;
+    }
+    
+    #programas .btn {
+        font-size: 0.9rem;
+        padding: 8px 20px;
+    }
+    
+    /* Contact section mobile adjustments */
+    #contacto {
+        padding: 40px 0;
+    }
+    
+    #contacto h2 {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    .contact-grid {
+        display: block; /* Override grid on mobile */
+        gap: 0;
+    }
+    
+    .contact-form {
+        margin-bottom: 2rem;
+    }
+    
+    .contact-form h3 {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+    }
+    
+    .contact-form .form-label {
+        font-size: 0.9rem;
+        margin-bottom: 0.25rem;
+    }
+    
+    .contact-form .form-control {
+        font-size: 0.9rem;
+        padding: 10px 12px;
+        margin-bottom: 0.75rem;
+    }
+    
+    .contact-form .btn {
+        font-size: 1rem;
+        padding: 12px 0;
+    }
+    
+    .contact-info {
+        padding: 1.5rem;
+        margin-top: 1rem;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+    }
+    
+    .contact-item {
+        margin-bottom: 1.5rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contact-item:last-child {
+        margin-bottom: 0;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+        margin: 0 auto 0.75rem auto;
+    }
+    
+    .contact-details h4 {
+        font-size: 1rem;
+        margin-bottom: 0.25rem;
+    }
+    
+    .contact-details p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    
+    /* Footer mobile adjustments */
+    footer {
+        padding: 2rem 0 1rem;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .footer-info,
+    .footer-links,
+    .footer-contact {
+        flex: none;
+        min-width: auto;
+    }
+    
+    .footer-info h4 {
+        font-size: 1.1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .footer-info p {
+        font-size: 0.9rem;
+    }
+    
+    .footer-links h5,
+    .footer-contact h5 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .footer-links a,
+    .footer-contact p {
+        font-size: 0.9rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+}
+
+/* ===================================
+   Image Responsiveness
+   =================================== */
+/* Ensure all images are responsive across all breakpoints */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Card images specific responsiveness */
+.card-img-top {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Hero background image responsiveness */
+#hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ===================================
+   Flexbox and Grid Layout Adjustments
+   =================================== */
+
+/* Ensure flexbox layouts are responsive */
+.navbar-nav {
+    flex-direction: row;
+}
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 1rem;
+    }
+}
+
+/* Contact grid responsive behavior */
+@media (min-width: 768px) {
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-grid {
+        display: block;
+    }
+}
+
+/* Footer flexbox responsive behavior */
+@media (min-width: 768px) {
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        text-align: left;
+    }
+}
+
+@media (max-width: 767px) {
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* ===================================
+   New Sections Responsive Styles
+   =================================== */
+
+/* Mobile adjustments for new sections */
+@media (max-width: 767px) {
+    /* About Us mobile */
+    #nosotros {
+        padding: 40px 0;
+    }
+    
+    .stat-item {
+        margin-bottom: 2rem;
+    }
+    
+    .stat-item h3 {
+        font-size: 2rem;
+    }
+    
+    .feature-item {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .feature-item .d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .feature-icon {
+        margin-bottom: 1rem;
+        margin-right: 0 !important;
+    }
+    
+    /* Advantages mobile */
+    #ventajas {
+        padding: 40px 0;
+    }
+    
+    .advantage-card {
+        margin-bottom: 2rem;
+    }
+    
+    /* Testimonials mobile */
+    #testimonios {
+        padding: 40px 0;
+    }
+    
+    .testimonial-card {
+        margin-bottom: 2rem;
+    }
+    
+    /* Admission mobile */
+    #admision {
+        padding: 40px 0;
+    }
+    
+    .cta-buttons .btn {
+        min-width: auto;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+    
+    .info-item {
+        text-align: center;
+    }
+}
+
+/* Tablet adjustments */
+@media (min-width: 768px) and (max-width: 1023px) {
+    /* About Us tablet */
+    #nosotros {
+        padding: 60px 0;
+    }
+    
+    .stat-item h3 {
+        font-size: 2.5rem;
+    }
+    
+    /* Advantages tablet */
+    #ventajas {
+        padding: 60px 0;
+    }
+    
+    /* Testimonials tablet */
+    #testimonios {
+        padding: 60px 0;
+    }
+    
+    /* Admission tablet */
+    #admision {
+        padding: 60px 0;
+    }
+}
+
+/* Desktop adjustments */
+@media (min-width: 1024px) {
+    /* About Us desktop */
+    #nosotros {
+        padding: 80px 0;
+    }
+    
+    .stat-item h3 {
+        font-size: 3rem;
+    }
+    
+    .feature-item:hover {
+        transform: translateX(10px);
+        transition: transform 0.3s ease;
+    }
+    
+    /* Advantages desktop */
+    #ventajas {
+        padding: 80px 0;
+    }
+    
+    /* Testimonials desktop */
+    #testimonios {
+        padding: 80px 0;
+    }
+    
+    /* Admission desktop */
+    #admision {
+        padding: 80px 0;
+    }
+    
+    .cta-buttons .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+}
+
+/* Large desktop adjustments */
+@media (min-width: 1280px) {
+    /* About Us large desktop */
+    #nosotros {
+        padding: 100px 0;
+    }
+    
+    /* Advantages large desktop */
+    #ventajas {
+        padding: 100px 0;
+    }
+    
+    /* Testimonials large desktop */
+    #testimonios {
+        padding: 100px 0;
+    }
+    
+    /* Admission large desktop */
+    #admision {
+        padding: 100px 0;
+    }
+}

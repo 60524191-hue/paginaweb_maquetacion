@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Instituto Superior Tecnológico Jaime Cerrón Palomino - Programas de Diseño y Programación Web, y Producción Agropecuaria">
+    <meta name="keywords" content="instituto, tecnológico, diseño web, programación, producción agropecuaria">
+    <meta name="author" content="Instituto Superior Tecnológico Jaime Cerrón Palomino">
+    
+    <!-- Performance and resource hints -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0f0f0f">
+    
+    <title>Instituto Superior Tecnológico Jaime Cerrón Palomino</title>
+    
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    
+    <!-- Google Fonts with performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="images/hero-bg.svg" type="image/svg+xml">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- For production, consider using minified CSS: -->
+    <!-- <link rel="stylesheet" href="css/styles.min.css"> -->
+    
+    <!-- Performance optimizations implemented:
+         - Lazy loading for images with loading="lazy"
+         - Async decoding for images with decoding="async"
+         - Font display swap for Google Fonts
+         - DNS prefetch for external resources
+         - Preload for critical hero background image
+         - Hardware acceleration for animations
+         - Optimized background attachment (scroll on mobile, fixed on desktop)
+         - Minified CSS version available for production
+    -->
+</head>
+<body>
+    <!-- Skip link for keyboard navigation -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- Header and Navigation -->
+    <header role="banner">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" role="navigation" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="#hero" aria-label="Ir al inicio - Instituto Jaime Cerrón Palomino">INSTITUTO JAIME CERRÓN PALOMINO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto" role="menubar">
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#hero" role="menuitem" aria-label="Ir a la sección de inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#nosotros" role="menuitem" aria-label="Ir a la sección sobre nosotros">Nosotros</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#programas" role="menuitem" aria-label="Ir a la sección de programas académicos">Programas</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#ventajas" role="menuitem" aria-label="Ir a la sección de ventajas">¿Por qué elegirnos?</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#testimonios" role="menuitem" aria-label="Ir a la sección de testimonios">Testimonios</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link" href="#contacto" role="menuitem" aria-label="Ir a la sección de contacto">Contacto</a>
+                        </li>
+                        <li class="nav-item" role="none">
+                            <a class="nav-link btn btn-primary text-white px-3 py-2 ms-2" href="#admision" role="menuitem" aria-label="Proceso de admisión">Admisión</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main role="main" id="main-content">
+        <!-- Hero Section -->
+        <section id="hero" role="banner" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <img src="images/logo.png" alt="Logo del Instituto Superior Tecnológico Jaime Cerrón Palomino" class="hero-logo" loading="eager" decoding="async">
+                <h1 id="hero-title">Instituto Superior Tecnológico Público "Jaime Cerrón Palomino"</h1>
+                <h2>Formando profesionales de excelencia para el futuro</h2>
+                <a href="#programas" class="btn btn-primary btn-lg" role="button" aria-label="Conocer más sobre nuestros programas académicos">Conoce Nuestros Programas</a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="nosotros" role="region" aria-labelledby="nosotros-title">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <h2 id="nosotros-title" class="display-4 fw-bold text-primary mb-4">Sobre Nosotros</h2>
+                        <p class="lead mb-4">
+                            Con más de <strong>15 años de experiencia</strong> formando profesionales de excelencia, el Instituto Superior Tecnológico Público "Jaime Cerrón Palomino" se ha consolidado como una institución líder en educación tecnológica en la región.
+                        </p>
+                        <p class="mb-4">
+                            Nuestro compromiso es brindar una educación de calidad que combine teoría y práctica, preparando a nuestros estudiantes para enfrentar los desafíos del mundo laboral actual con las competencias técnicas y humanas necesarias para destacar en sus campos profesionales.
+                        </p>
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="display-6 fw-bold text-primary">500+</h3>
+                                    <p class="text-muted">Egresados</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="display-6 fw-bold text-primary">95%</h3>
+                                    <p class="text-muted">Empleabilidad</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="display-6 fw-bold text-primary">15+</h3>
+                                    <p class="text-muted">Años de experiencia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-features">
+                            <div class="feature-item d-flex align-items-start mb-4">
+                                <div class="feature-icon me-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-award text-primary" viewBox="0 0 16 16">
+                                        <path d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68L9.669.864zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702 1.509.229z"/>
+                                        <path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1 4 11.794z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold">Excelencia Académica</h4>
+                                    <p class="text-muted mb-0">Programas académicos actualizados con las últimas tendencias tecnológicas y metodologías de enseñanza innovadoras.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item d-flex align-items-start mb-4">
+                                <div class="feature-icon me-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-people text-primary" viewBox="0 0 16 16">
+                                        <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1h8Zm-7.978-1A.261.261 0 0 1 7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002A.274.274 0 0 1 15 13H7.022ZM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM6.936 9.28a5.88 5.88 0 0 0-1.23-.247A7.35 7.35 0 0 0 5 9c-4 0-5 3-5 4 0 .667.333 1 1 1h4.216A2.238 2.238 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816ZM4.92 10A5.493 5.493 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold">Docentes Especializados</h4>
+                                    <p class="text-muted mb-0">Profesionales con amplia experiencia en el sector, comprometidos con la formación integral de nuestros estudiantes.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item d-flex align-items-start mb-4">
+                                <div class="feature-icon me-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-laptop text-primary" viewBox="0 0 16 16">
+                                        <path d="M13.5 3a.5.5 0 0 1 .5.5V11H2V3.5a.5.5 0 0 1 .5-.5h11zm-11-1A1.5 1.5 0 0 0 1 3.5V12h14V3.5A1.5 1.5 0 0 0 13.5 2h-11zM0 12.5h16a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold">Tecnología de Vanguardia</h4>
+                                    <p class="text-muted mb-0">Laboratorios equipados con la última tecnología para garantizar un aprendizaje práctico y actualizado.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item d-flex align-items-start">
+                                <div class="feature-icon me-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-briefcase text-primary" viewBox="0 0 16 16">
+                                        <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5zm1.886 6.914L15 7.151V12.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5V7.15l6.614 1.764a1.5 1.5 0 0 0 .772 0zM1.5 4h13a.5.5 0 0 1 .5.5v1.616L8.129 7.948a.5.5 0 0 1-.258 0L1 6.116V4.5a.5.5 0 0 1 .5-.5z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold">Inserción Laboral</h4>
+                                    <p class="text-muted mb-0">Convenios con empresas del sector para facilitar prácticas profesionales y oportunidades de empleo.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs Section -->
+        <section id="programas" role="region" aria-labelledby="programas-title">
+            <div class="container">
+                <h2 id="programas-title" class="text-center mb-5">Nuestros Programas Académicos</h2>
+                <div class="row">
+                    <!-- Diseño y Programación Web Card -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="card h-100">
+                            <img src="images/programa-web.jpg" class="card-img-top" alt="Estudiantes trabajando en diseño y programación web con computadoras modernas" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title">Diseño y Programación Web</h3>
+                                <p class="card-text">
+                                    La carrera de Diseño y Programación Web forma profesionales capaces de planificar, diseñar y desarrollar sitios digitales eficientes. Integra habilidades en maquetación, usabilidad, programación, responsive design y gestión visual para crear soluciones tecnológicas modernas y adaptadas a diferentes necesidades actuales.
+                                </p>
+                                <h4 class="mt-3 mb-2">Beneficios del Programa:</h4>
+                                <ul class="benefits-list">
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-code-slash" viewBox="0 0 16 16" role="img" aria-label="Icono de programación">
+                                            <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294l4-13zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0zm6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0z"/>
+                                        </svg>
+                                        Dominio completo de HTML5, CSS3, JavaScript y frameworks modernos como React y Vue.js
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-phone" viewBox="0 0 16 16" role="img" aria-label="Icono de dispositivos móviles">
+                                            <path d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h6zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H5z"/>
+                                            <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+                                        </svg>
+                                        Desarrollo de aplicaciones web responsive que funcionan perfectamente en móviles, tablets y escritorio
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-briefcase" viewBox="0 0 16 16" role="img" aria-label="Icono de oportunidades laborales">
+                                            <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5zm1.886 6.914L15 7.151V12.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5V7.15l6.614 1.764a1.5 1.5 0 0 0 .772 0zM1.5 4h13a.5.5 0 0 1 .5.5v1.616L8.129 7.948a.5.5 0 0 1-.258 0L1 6.116V4.5a.5.5 0 0 1 .5-.5z"/>
+                                        </svg>
+                                        Preparación para trabajar como desarrollador full-stack, diseñador UX/UI o emprender tu propio negocio digital
+                                    </li>
+                                </ul>
+                                <a href="#contacto" class="btn btn-primary mt-3" role="button" aria-label="Obtener más información sobre el programa de Diseño y Programación Web">Más Información</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producción Agropecuaria Card -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="card h-100">
+                            <img src="images/programa-agro.jpg" class="card-img-top" alt="Estudiantes trabajando en campo agrícola con cultivos y ganado" loading="lazy" decoding="async">
+                            <div class="card-body">
+                                <h3 class="card-title">Producción Agropecuaria</h3>
+                                <p class="card-text">
+                                    El programa de Producción Agropecuaria forma profesionales capaces de gestionar sistemas agrícolas y pecuarios de manera sostenible y rentable. Integra conocimientos en cultivo, manejo de suelos, crianza de ganado, sanidad animal y agronegocios, preparando técnicos competentes para liderar proyectos productivos que generen impacto económico y social en las comunidades rurales, con formación práctica en campos experimentales y productores locales.
+                                </p>
+                                <h4 class="mt-3 mb-2">Beneficios del Programa:</h4>
+                                <ul class="benefits-list">
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-tree" viewBox="0 0 16 16" role="img" aria-label="Icono de agricultura y cultivos">
+                                            <path d="M8.416.223a.5.5 0 0 0-.832 0l-3 4.5A.5.5 0 0 0 5 5.5h.098L3.076 8.735A.5.5 0 0 0 3.5 9.5h.191l-1.638 3.276a.5.5 0 0 0 .447.724H7V16h2v-2.5h4.5a.5.5 0 0 0 .447-.724L12.31 9.5h.191a.5.5 0 0 0 .424-.765L10.902 5.5H11a.5.5 0 0 0 .416-.777l-3-4.5z"/>
+                                        </svg>
+                                        Dominio de técnicas modernas de cultivo, manejo de suelos, sistemas de riego tecnificado y producción orgánica sostenible
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-heart-pulse" viewBox="0 0 16 16" role="img" aria-label="Icono de sanidad animal">
+                                            <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053.918 3.995.78 5.323 1.508 7H.43c-2.128-5.697 4.165-8.83 7.394-5.857.06.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17c3.23-2.974 9.522.159 7.394 5.856h-1.078c.728-1.677.59-3.005.108-3.947C13.486.878 10.4.28 8.717 2.01L8 2.748ZM2.212 10h1.315C4.593 11.183 6.05 12.458 8 13.795c1.949-1.337 3.407-2.612 4.473-3.795h1.315c-1.265 1.566-3.14 3.25-5.788 5-2.648-1.75-4.523-3.434-5.788-5Z"/>
+                                            <path d="M10.464 3.314a.5.5 0 0 0-.945.049L7.921 8.956 6.464 5.314a.5.5 0 0 0-.88-.091L3.732 8H.5a.5.5 0 0 0 0 1H4a.5.5 0 0 0 .416-.223l1.473-2.209 1.647 4.118a.5.5 0 0 0 .945-.049l1.598-5.593 1.457 3.642A.5.5 0 0 0 12 9h3.5a.5.5 0 0 0 0-1h-3.162l-1.874-4.686Z"/>
+                                        </svg>
+                                        Competencias integrales en crianza y manejo de ganado, incluyendo nutrición animal, sanidad y mejoramiento genético
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-graph-up-arrow" viewBox="0 0 16 16" role="img" aria-label="Icono de crecimiento empresarial">
+                                            <path fill-rule="evenodd" d="M0 0h1v15h15v1H0V0Zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5Z"/>
+                                        </svg>
+                                        Formación en agronegocios, comercialización y gestión empresarial rural para liderar proyectos productivos rentables
+                                    </li>
+                                </ul>
+                                <a href="#contacto" class="btn btn-primary mt-3" role="button" aria-label="Obtener más información sobre el programa de Producción Agropecuaria">Más Información</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="ventajas" role="region" aria-labelledby="ventajas-title" class="bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 id="ventajas-title" class="display-4 fw-bold text-primary mb-3">¿Por qué elegirnos?</h2>
+                    <p class="lead text-muted">Descubre las ventajas que nos convierten en la mejor opción para tu formación profesional</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-mortarboard text-primary" viewBox="0 0 16 16">
+                                    <path d="M8.211 2.047a.5.5 0 0 0-.422 0L.5 5.5l7.5 3.5 7.5-3.5-7.289-3.453zM15 6.84l-7 3.267v4.893L15 11.84V6.84zM1 6.84v5L8 14.893V10.107L1 6.84z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Educación Práctica</h3>
+                            <p class="text-muted">70% de nuestro plan de estudios está enfocado en práctica real con proyectos del mundo laboral.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-building text-primary" viewBox="0 0 16 16">
+                                    <path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1ZM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1ZM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1ZM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Z"/>
+                                    <path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V1Zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3V1Z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Convenios Empresariales</h3>
+                            <p class="text-muted">Alianzas estratégicas con más de 50 empresas para prácticas profesionales y empleabilidad.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-clock text-primary" viewBox="0 0 16 16">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Horarios Flexibles</h3>
+                            <p class="text-muted">Turnos matutino, vespertino y nocturno para adaptarse a tu estilo de vida.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-currency-dollar text-primary" viewBox="0 0 16 16">
+                                    <path d="M4 10.781c.148 1.667 1.513 2.85 3.591 3.003V15h1.043v-1.216c2.27-.179 3.678-1.438 3.678-3.3 0-1.59-.947-2.51-2.956-3.028l-.722-.187V3.467c1.122.11 1.879.714 2.07 1.616h1.47c-.166-1.6-1.54-2.748-3.54-2.875V1H7.591v1.233c-1.939.23-3.27 1.472-3.27 3.156 0 1.454.966 2.483 2.661 2.917l.61.162v4.031c-1.149-.17-1.94-.8-2.131-1.718H4zm3.391-3.836c-1.043-.263-1.6-.825-1.6-1.616 0-.944.704-1.641 1.8-1.828v3.495l-.2-.05zm1.591 1.872c1.287.323 1.852.859 1.852 1.769 0 1.097-.826 1.828-2.2 1.939V8.73l.348.086z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Costos Accesibles</h3>
+                            <p class="text-muted">Educación de calidad a precios justos con opciones de financiamiento y becas disponibles.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-shield-check text-primary" viewBox="0 0 16 16">
+                                    <path d="M5.338 1.59a61.44 61.44 0 0 0-2.837.856.481.481 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.725 10.725 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.55.55 0 0 0 .101.025.615.615 0 0 0 .1-.025c.076-.023.174-.061.294-.118.24-.113.547-.29.893-.533a10.726 10.726 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524zM5.072.56C6.157.265 7.31 0 8 0s1.843.265 2.928.56c1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.775 11.775 0 0 1-2.517 2.453 7.159 7.159 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7.158 7.158 0 0 1-1.048-.625 11.777 11.777 0 0 1-2.517-2.453C1.928 10.487.545 7.169 1.141 2.692A1.54 1.54 0 0 1 2.185 1.43 62.456 62.456 0 0 1 5.072.56z"/>
+                                    <path d="M10.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Certificación Oficial</h3>
+                            <p class="text-muted">Títulos reconocidos por el Ministerio de Educación con validez nacional e internacional.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="advantage-card text-center h-100 p-4">
+                            <div class="advantage-icon mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-headset text-primary" viewBox="0 0 16 16">
+                                    <path d="M8 1a5 5 0 0 0-5 5v1h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a6 6 0 1 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5H9.366a1 1 0 0 1-.866-.5l-1.732-3a.5.5 0 0 1 .866-.5l1.732 3H11.5A1.5 1.5 0 0 0 13 12V6a5 5 0 0 0-5-5z"/>
+                                </svg>
+                            </div>
+                            <h3 class="h4 fw-bold mb-3">Soporte Continuo</h3>
+                            <p class="text-muted">Acompañamiento académico y profesional durante toda tu carrera y después de graduarte.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonios" role="region" aria-labelledby="testimonios-title">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 id="testimonios-title" class="display-4 fw-bold text-primary mb-3">Lo que dicen nuestros egresados</h2>
+                    <p class="lead text-muted">Historias de éxito que nos motivan a seguir formando profesionales de excelencia</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card h-100 p-4">
+                            <div class="testimonial-content mb-4">
+                                <div class="stars mb-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                </div>
+                                <p class="testimonial-text">"Gracias al programa de Diseño Web, ahora trabajo como desarrollador full-stack en una empresa internacional. La formación práctica fue clave para mi éxito profesional."</p>
+                            </div>
+                            <div class="testimonial-author d-flex align-items-center">
+                                <div class="author-avatar me-3">
+                                    <div class="avatar-placeholder bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                        <span class="fw-bold">MA</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">María Ángeles</h5>
+                                    <p class="text-muted mb-0 small">Egresada Diseño Web 2022</p>
+                                    <p class="text-muted mb-0 small">Desarrolladora Full-Stack</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card h-100 p-4">
+                            <div class="testimonial-content mb-4">
+                                <div class="stars mb-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                </div>
+                                <p class="testimonial-text">"El programa de Producción Agropecuaria me dio las herramientas para modernizar la granja familiar. Ahora tenemos un negocio próspero y sostenible."</p>
+                            </div>
+                            <div class="testimonial-author d-flex align-items-center">
+                                <div class="author-avatar me-3">
+                                    <div class="avatar-placeholder bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                        <span class="fw-bold">CR</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">Carlos Ramírez</h5>
+                                    <p class="text-muted mb-0 small">Egresado Producción Agropecuaria 2021</p>
+                                    <p class="text-muted mb-0 small">Empresario Agropecuario</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="testimonial-card h-100 p-4">
+                            <div class="testimonial-content mb-4">
+                                <div class="stars mb-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-star-fill text-warning" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                </div>
+                                <p class="testimonial-text">"La calidad de los docentes y el enfoque práctico del instituto me permitieron conseguir trabajo antes de graduarme. ¡Totalmente recomendado!"</p>
+                            </div>
+                            <div class="testimonial-author d-flex align-items-center">
+                                <div class="author-avatar me-3">
+                                    <div class="avatar-placeholder bg-info text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                        <span class="fw-bold">LM</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">Luis Mendoza</h5>
+                                    <p class="text-muted mb-0 small">Egresado Diseño Web 2023</p>
+                                    <p class="text-muted mb-0 small">UX/UI Designer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission CTA Section -->
+        <section id="admision" role="region" aria-labelledby="admision-title" class="bg-primary text-white">
+            <div class="container text-center">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 id="admision-title" class="display-4 fw-bold mb-4">¡Inicia tu futuro profesional hoy!</h2>
+                        <p class="lead mb-4">
+                            Las inscripciones para el próximo ciclo académico están abiertas. 
+                            No pierdas la oportunidad de formar parte de nuestra comunidad educativa.
+                        </p>
+                        <div class="admission-info mb-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="info-item">
+                                        <h4 class="h5 fw-bold">Inicio de Clases</h4>
+                                        <p class="mb-0">Marzo 2025</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="info-item">
+                                        <h4 class="h5 fw-bold">Duración</h4>
+                                        <p class="mb-0">3 años</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="info-item">
+                                        <h4 class="h5 fw-bold">Modalidad</h4>
+                                        <p class="mb-0">Presencial</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cta-buttons">
+                            <a href="#contacto" class="btn btn-light btn-lg me-3 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-info-circle me-2" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                                    <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+                                </svg>
+                                Más Información
+                            </a>
+                            <a href="tel:064481430" class="btn btn-outline-light btn-lg mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-telephone me-2" viewBox="0 0 16 16">
+                                    <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122L9.98 10.97a.68.68 0 0 1-.198-.013c-.59-.166-1.213-.493-1.827-1.107a9.864 9.864 0 0 1-1.107-1.827.68.68 0 0 1-.013-.198l.540-1.805a.678.678 0 0 0-.122-.58L5.459 2.733a.678.678 0 0 0-.805-.405z"/>
+                                </svg>
+                                Llamar Ahora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" role="region" aria-labelledby="contacto-title">
+            <div class="container">
+                <h2 id="contacto-title" class="text-center mb-5">Contáctanos</h2>
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+                        <h3 class="mb-4">Envíanos un mensaje</h3>
+                        <form id="contactForm" novalidate role="form" aria-labelledby="form-title">
+                            <div class="sr-only" id="form-title">Formulario de contacto del Instituto</div>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre completo *</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" required>
+                                <div class="invalid-feedback">
+                                    Por favor, ingresa tu nombre completo.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo electrónico *</label>
+                                <input type="email" class="form-control" id="email" name="email" 
+                                       pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+                                <div class="invalid-feedback">
+                                    Por favor, ingresa un correo electrónico válido.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="telefono" class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" id="telefono" name="telefono">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje *</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                                <div class="invalid-feedback">
+                                    Por favor, escribe tu mensaje.
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg w-100" aria-describedby="form-title">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="contact-info" role="complementary" aria-labelledby="contact-info-title">
+                        <h3 id="contact-info-title" class="mb-4">Información de contacto</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16" role="img" aria-label="Icono de ubicación">
+                                    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Dirección</h4>
+                                <p>Chupaca-Chongos Bajo, Perú • Huancayo, Perú • Huancavelica, Perú</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16" role="img" aria-label="Icono de teléfono">
+                                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Teléfono</h4>
+                                <p>(064) 481-430<br>
+                                (064) 481-431</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16" role="img" aria-label="Icono de correo electrónico">
+                                    <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Correo electrónico</h4>
+                                <p>informes@istjcp.edu.pe<br>
+                                admision@istjcp.edu.pe</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-clock-fill" viewBox="0 0 16 16" role="img" aria-label="Icono de horario">
+                                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Horario de atención</h4>
+                                <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>
+                                Sábados: 8:00 AM - 1:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h4>Instituto Superior Tecnológico Público "Jaime Cerrón Palomino"</h4>
+                    <p>Formando profesionales de excelencia para el futuro tecnológico del Perú</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul role="list">
+                        <li><a href="#hero" aria-label="Ir a la sección de inicio">Inicio</a></li>
+                        <li><a href="#programas" aria-label="Ir a la sección de programas académicos">Programas Académicos</a></li>
+                        <li><a href="#contacto" aria-label="Ir a la sección de contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h5>Contacto</h5>
+                    <p>Chupaca-Chongos Bajo, Perú</p>
+                    <p>Teléfono: (064) 481-430</p>
+                    <p>Email: informes@istjcp.edu.pe</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Instituto Superior Tecnológico Público "Jaime Cerrón Palomino". Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript for form validation -->
+    <script>
+        // Form validation
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contactForm');
+            const inputs = form.querySelectorAll('input[required], textarea[required]');
+            
+            // Add real-time validation
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    validateField(this);
+                });
+                
+                input.addEventListener('input', function() {
+                    if (this.classList.contains('is-invalid')) {
+                        validateField(this);
+                    }
+                });
+            });
+            
+            // Form submission
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                let isValid = true;
+                inputs.forEach(input => {
+                    if (!validateField(input)) {
+                        isValid = false;
+                    }
+                });
+                
+                if (isValid) {
+                    // Here you would normally send the form data to a server
+                    alert('¡Gracias por tu mensaje! Te contactaremos pronto.');
+                    form.reset();
+                    // Remove validation classes
+                    inputs.forEach(input => {
+                        input.classList.remove('is-valid', 'is-invalid');
+                    });
+                }
+            });
+            
+            function validateField(field) {
+                const isValid = field.checkValidity();
+                
+                if (isValid) {
+                    field.classList.remove('is-invalid');
+                    field.classList.add('is-valid');
+                } else {
+                    field.classList.remove('is-valid');
+                    field.classList.add('is-invalid');
+                }
+                
+                return isValid;
+            }
+        });
+    </script>
+</body>
+</html>

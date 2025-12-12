@@ -1,0 +1,59 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="agroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#27ae60;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e8449;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#agroGradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="650" cy="100" r="50" fill="#f39c12" opacity="0.8"/>
+  
+  <!-- Hills background -->
+  <ellipse cx="200" cy="400" rx="250" ry="80" fill="#229954" opacity="0.6"/>
+  <ellipse cx="600" cy="420" rx="280" ry="90" fill="#1e8449" opacity="0.6"/>
+  
+  <!-- Field rows -->
+  <rect x="50" y="380" width="700" height="15" fill="#196f3d" opacity="0.7"/>
+  <rect x="50" y="410" width="700" height="15" fill="#145a32" opacity="0.7"/>
+  <rect x="50" y="440" width="700" height="15" fill="#0e4b26" opacity="0.7"/>
+  
+  <!-- Plants/crops -->
+  <g opacity="0.8">
+    <!-- Row 1 -->
+    <path d="M 100 380 Q 100 360 110 350 Q 100 360 90 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 200 380 Q 200 360 210 350 Q 200 360 190 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 300 380 Q 300 360 310 350 Q 300 360 290 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 400 380 Q 400 360 410 350 Q 400 360 390 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 500 380 Q 500 360 510 350 Q 500 360 490 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 600 380 Q 600 360 610 350 Q 600 360 590 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 700 380 Q 700 360 710 350 Q 700 360 690 350" fill="none" stroke="#52be80" stroke-width="3"/>
+    
+    <!-- Row 2 -->
+    <path d="M 150 410 Q 150 390 160 380 Q 150 390 140 380" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 250 410 Q 250 390 260 380 Q 250 390 240 380" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 350 410 Q 350 390 360 380 Q 350 390 340 380" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 450 410 Q 450 390 460 380 Q 450 390 440 380" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 550 410 Q 550 390 560 380 Q 550 390 540 380" fill="none" stroke="#52be80" stroke-width="3"/>
+    <path d="M 650 410 Q 650 390 660 380 Q 650 390 640 380" fill="none" stroke="#52be80" stroke-width="3"/>
+  </g>
+  
+  <!-- Barn/building silhouette -->
+  <rect x="600" y="280" width="120" height="100" fill="#8b4513" opacity="0.7"/>
+  <polygon points="600,280 660,240 720,280" fill="#a0522d" opacity="0.7"/>
+  <rect x="640" y="320" width="30" height="60" fill="#654321" opacity="0.8"/>
+  
+  <!-- Tree -->
+  <rect x="120" y="280" width="20" height="80" fill="#654321"/>
+  <circle cx="130" cy="270" r="40" fill="#229954" opacity="0.8"/>
+  <circle cx="110" cy="250" r="35" fill="#27ae60" opacity="0.8"/>
+  <circle cx="150" cy="250" r="35" fill="#27ae60" opacity="0.8"/>
+  
+  <!-- Title -->
+  <rect x="0" y="480" width="800" height="120" fill="rgba(0,0,0,0.4)"/>
+  <text x="400" y="530" font-family="Poppins, sans-serif" font-size="36" fill="white" text-anchor="middle" font-weight="bold">Producción Agropecuaria</text>
+  <text x="400" y="565" font-family="Open Sans, sans-serif" font-size="20" fill="rgba(255,255,255,0.9)" text-anchor="middle">Gestión sostenible del campo</text>
+</svg>
