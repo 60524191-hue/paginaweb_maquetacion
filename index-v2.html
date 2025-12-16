@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Instituto Superior Tecnológico Jaime Cerrón Palomino - Formando profesionales de excelencia en Diseño Web y Producción Agropecuaria">
+    <meta name="keywords" content="instituto tecnológico, diseño web, programación, producción agropecuaria, educación superior, Chupaca">
+    <meta name="author" content="Instituto Superior Tecnológico Jaime Cerrón Palomino">
+    <meta name="theme-color" content="#1e40af">
+    
+    <title>Instituto Superior Tecnológico Jaime Cerrón Palomino | Educación de Excelencia</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        :root {
+            /* Colores institucionales sólidos */
+            --primary-color: #1a365d;        /* Azul marino institucional */
+            --secondary-color: #2c5282;      /* Azul corporativo */
+            --accent-color: #2b6cb0;         /* Azul profesional */
+            --success-color: #2f855a;        /* Verde institucional */
+            --dark-color: #1a202c;           /* Gris carbón */
+            --light-color: #f7fafc;          /* Blanco institucional */
+            --gray-100: #edf2f7;             /* Gris muy claro */
+            --gray-200: #e2e8f0;             /* Gris claro */
+            --gray-300: #cbd5e0;             /* Gris medio claro */
+            --gray-600: #4a5568;             /* Gris medio */
+            --gray-700: #2d3748;             /* Gris oscuro */
+            --gray-800: #1a202c;             /* Gris muy oscuro */
+            --institutional-blue: #1e3a8a;   /* Azul institucional */
+            --professional-gray: #374151;    /* Gris profesional */
+            --innovation-teal: #0f766e;      /* Verde azulado innovación */
+            --order-navy: #1e293b;           /* Azul marino orden */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--gray-800);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        /* Modern Navigation */
+        .navbar-modern {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            padding: 1rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-modern.scrolled {
+            padding: 0.5rem 0;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .navbar-brand-modern {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary-color) !important;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand-modern img {
+            height: 40px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-brand-modern:hover img {
+            transform: scale(1.05);
+        }
+
+        .nav-link-modern {
+            font-weight: 500;
+            color: var(--gray-600) !important;
+            padding: 0.5rem 1rem !important;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-link-modern:hover {
+            color: var(--primary-color) !important;
+            background-color: rgba(59, 130, 246, 0.1);
+        }
+
+        .btn-cta {
+            background: var(--primary-color);
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-cta:hover {
+            background: var(--secondary-color);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-lg);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero-modern {
+            min-height: 100vh;
+            background: var(--light-color);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .hero-modern::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(26,54,93,0.06)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-logo {
+            max-width: 350px;
+            height: auto;
+            margin-bottom: 2rem;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+        }
+
+        @media (max-width: 768px) {
+            .hero-logo {
+                max-width: 250px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-logo {
+                max-width: 200px;
+            }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1.5rem;
+            text-shadow: none;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            color: var(--gray-600);
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            color: var(--dark-color);
+            background: white;
+            padding: 1.5rem 1rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+            border: 2px solid var(--gray-200);
+            transition: all 0.3s ease;
+        }
+
+        .stat-item:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+
+        /* Modern Cards */
+        .card-modern {
+            background: white;
+            border-radius: 0.75rem;
+            border: 2px solid var(--gray-200);
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .card-modern:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
+
+        .card-modern .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .card-modern:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+        /* Feature Cards */
+        .feature-card {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            text-align: center;
+            border: 2px solid var(--gray-200);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-color);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 2rem;
+        }
+
+        /* Testimonial Cards */
+        .testimonial-card {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            border: 2px solid var(--gray-200);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--primary-color);
+            font-family: serif;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 0.5rem;
+            background: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            margin-right: 1rem;
+        }
+
+        /* Modern Sections */
+        .section-modern {
+            padding: 5rem 0;
+        }
+
+        .section-modern.bg-light {
+            background: var(--gray-100) !important;
+            border-top: 1px solid var(--gray-200);
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: 3rem;
+        }
+
+        /* Contact Section */
+        .contact-modern {
+            background: var(--gray-100);
+            color: var(--dark-color);
+            position: relative;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .contact-modern::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="contact-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(26,54,93,0.04)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23contact-grid)"/></svg>');
+            opacity: 1;
+        }
+
+        .contact-card {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            border: 2px solid var(--gray-200);
+            position: relative;
+            z-index: 2;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .form-control-modern {
+            background: white;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            border-radius: 0.75rem;
+            color: var(--dark-color);
+            padding: 0.75rem 1rem;
+        }
+
+        .form-control-modern::placeholder {
+            color: rgba(0, 0, 0, 0.5);
+        }
+
+        .form-control-modern:focus {
+            background: white;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(30, 64, 175, 0.25);
+            color: var(--dark-color);
+        }
+
+        /* Footer */
+        .footer-modern {
+            background: var(--dark-color);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--accent-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-stats {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .navbar-modern {
+                padding: 0.75rem 0;
+            }
+            
+            .section-modern {
+                padding: 3rem 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Utility Classes */
+        .bg-gradient-primary {
+            background: var(--gradient-primary);
+        }
+
+        .bg-gradient-accent {
+            background: var(--gradient-accent);
+        }
+
+        .text-gradient {
+            color: var(--primary-color);
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-modern" id="navbar">
+        <div class="container">
+            <a class="navbar-brand-modern" href="#home">
+                <img src="images/logo.png" alt="Logo ISTJCP" style="height: 40px; width: auto;" class="me-2">
+                ISTJCP
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#about">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#programs">Programas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#advantages">Ventajas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#testimonials">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-modern" href="#contact">Contacto</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex gap-2">
+                    <a href="#survey" class="btn btn-outline-primary">Encuesta</a>
+                    <a href="#contact" class="btn btn-cta">Admisión 2026</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-modern">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="hero-content">
+                        <img src="images/logo.png" alt="Logo ISTJCP" class="hero-logo">
+                        <h1 class="hero-title">
+                            Instituto Superior Tecnológico
+                            <span class="text-gradient">Jaime Cerrón Palomino</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Formando profesionales de excelencia para el futuro tecnológico del Perú
+                        </p>
+                        
+                        <div class="d-flex gap-3 mb-4">
+                            <a href="#programs" class="btn btn-cta btn-lg">
+                                <i class="bi bi-rocket-takeoff me-2"></i>
+                                Explorar Programas
+                            </a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg">
+                                <i class="bi bi-telephone me-2"></i>
+                                Contactar
+                            </a>
+                        </div>
+                        
+
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="text-center">
+                        <img src="images/programa-web-real.jpg" alt="Estudiantes" class="img-fluid rounded-4 shadow-lg" style="max-width: 500px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="section-modern bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h2 class="section-title">Sobre Nosotros</h2>
+                    <p class="section-subtitle">
+                        Con más de 15 años de experiencia formando profesionales de excelencia
+                    </p>
+                    
+                    <p class="mb-4">
+                        El Instituto Superior Tecnológico Público "Jaime Cerrón Palomino" se ha consolidado como una institución líder en educación tecnológica, comprometida con la formación integral de profesionales competentes y éticos.
+                    </p>
+                    
+                    <div class="row g-4 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                    <i class="bi bi-award"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1">Excelencia</h5>
+                                    <small class="text-muted">Educación de calidad</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                    <i class="bi bi-people"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1">Comunidad</h5>
+                                    <small class="text-muted">Ambiente colaborativo</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1">Tecnología</h5>
+                                    <small class="text-muted">Equipos modernos</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                    <i class="bi bi-briefcase"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1">Empleabilidad</h5>
+                                    <small class="text-muted">Inserción laboral</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#programs" class="btn btn-cta">
+                        <i class="bi bi-arrow-right me-2"></i>
+                        Conocer Programas
+                    </a>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="position-relative">
+                        <div class="card-modern p-4">
+                            <h4 class="text-primary mb-3">Nuestra Misión</h4>
+                            <p class="mb-4">
+                                Formar profesionales técnicos competentes, innovadores y éticos, comprometidos con el desarrollo sostenible de la región y del país.
+                            </p>
+                            
+                            <h4 class="text-primary mb-3">Nuestra Visión</h4>
+                            <p class="mb-0">
+                                Ser reconocidos como la institución líder en educación tecnológica superior en la región central del Perú.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section-modern">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Nuestros Programas Académicos</h2>
+                <p class="section-subtitle">
+                    Programas diseñados para las demandas del mercado laboral actual
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Diseño y Programación Web -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-modern h-100">
+                        <img src="images/deseño  de pagonas web .jfif" class="card-img-top" alt="Diseño y Programación Web">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                    <i class="bi bi-code-slash"></i>
+                                </div>
+                                <h3 class="card-title mb-0">Diseño y Programación Web</h3>
+                            </div>
+                            
+                            <p class="card-text mb-4">
+                                Forma profesionales capaces de crear soluciones digitales innovadoras, dominando tecnologías modernas y metodologías ágiles de desarrollo.
+                            </p>
+                            
+                            <div class="mb-4">
+                                <h5 class="text-primary mb-3">Lo que aprenderás:</h5>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        HTML5, CSS3, JavaScript y frameworks modernos
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Desarrollo responsive y mobile-first
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        UX/UI Design y prototipado
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Bases de datos y desarrollo backend
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="d-flex gap-2">
+                                <a href="#contact" class="btn btn-cta flex-fill">
+                                    <i class="bi bi-info-circle me-2"></i>
+                                    Más Información
+                                </a>
+                                <a href="#contact" class="btn btn-outline-primary">
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Producción Agropecuaria -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-modern h-100">
+                        <img src="images/agropecuaria.jfif" class="card-img-top" alt="Producción Agropecuaria">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="feature-icon me-3" style="width: 50px; height: 50px; font-size: 1.2rem; background: var(--success-color);">
+                                    <i class="bi bi-tree"></i>
+                                </div>
+                                <h3 class="card-title mb-0">Producción Agropecuaria</h3>
+                            </div>
+                            
+                            <p class="card-text mb-4">
+                                Prepara técnicos especializados en sistemas productivos sostenibles, con enfoque en innovación tecnológica y gestión empresarial rural.
+                            </p>
+                            
+                            <div class="mb-4">
+                                <h5 class="text-primary mb-3">Lo que aprenderás:</h5>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Técnicas modernas de cultivo y riego
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Manejo integral de ganado
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Agronegocios y comercialización
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                        Producción orgánica y sostenible
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="d-flex gap-2">
+                                <a href="#contact" class="btn btn-cta flex-fill">
+                                    <i class="bi bi-info-circle me-2"></i>
+                                    Más Información
+                                </a>
+                                <a href="#contact" class="btn btn-outline-primary">
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="section-modern bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">¿Por qué elegirnos?</h2>
+                <p class="section-subtitle">
+                    Ventajas que nos convierten en tu mejor opción educativa
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                        <h4 class="mb-3">Educación Práctica</h4>
+                        <p class="text-muted">
+                            70% de práctica real con proyectos del mundo laboral y tecnología de vanguardia.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h4 class="mb-3">Convenios Empresariales</h4>
+                        <p class="text-muted">
+                            Alianzas con más de 50 empresas para prácticas profesionales y empleabilidad.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-clock"></i>
+                        </div>
+                        <h4 class="mb-3">Horarios Flexibles</h4>
+                        <p class="text-muted">
+                            Turnos matutino, vespertino y nocturno adaptados a tu estilo de vida.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-currency-dollar"></i>
+                        </div>
+                        <h4 class="mb-3">Costos Accesibles</h4>
+                        <p class="text-muted">
+                            Educación de calidad a precios justos con opciones de financiamiento.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4 class="mb-3">Certificación Oficial</h4>
+                        <p class="text-muted">
+                            Títulos reconocidos por el Ministerio de Educación con validez nacional.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <h4 class="mb-3">Soporte Continuo</h4>
+                        <p class="text-muted">
+                            Acompañamiento académico durante y después de tu formación profesional.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-modern">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Lo que dicen nuestros egresados</h2>
+                <p class="section-subtitle">
+                    Historias de éxito que nos motivan a seguir creciendo
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="mb-3">
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="mb-3">
+                                "Gracias al programa de Diseño Web, ahora trabajo como desarrollador full-stack en una empresa internacional. La formación práctica fue clave."
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar">MA</div>
+                            <div>
+                                <h6 class="mb-0">María Ángeles</h6>
+                                <small class="text-muted">Desarrolladora Full-Stack</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="mb-3">
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="mb-3">
+                                "El programa de Producción Agropecuaria me dio las herramientas para modernizar la granja familiar. Ahora tenemos un negocio próspero."
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar" style="background: var(--success-color);">CR</div>
+                            <div>
+                                <h6 class="mb-0">Carlos Ramírez</h6>
+                                <small class="text-muted">Empresario Agropecuario</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="mb-3">
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="mb-3">
+                                "La calidad de los docentes y el enfoque práctico me permitieron conseguir trabajo antes de graduarme. ¡Totalmente recomendado!"
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar" style="background: var(--innovation-teal);">LM</div>
+                            <div>
+                                <h6 class="mb-0">Luis Mendoza</h6>
+                                <small class="text-muted">UX/UI Designer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Survey Section -->
+    <section id="survey" class="section-modern bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5" data-aos="fade-up">
+                        <h2 class="section-title">Encuesta de Seguimiento</h2>
+                        <p class="section-subtitle">
+                            Estimado egresado, tu opinión es valiosa para mejorar nuestra calidad educativa
+                        </p>
+                    </div>
+                    
+                    <div class="card-modern p-4" data-aos="fade-up" data-aos-delay="100">
+                        <form id="surveyForm" class="needs-validation" novalidate>
+                            <div class="alert alert-info d-flex align-items-center mb-4">
+                                <i class="bi bi-info-circle me-2"></i>
+                                <div>
+                                    <strong>Información importante:</strong> Esta encuesta está dirigida a egresados del Instituto. Los campos marcados con (*) son obligatorios.
+                                </div>
+                            </div>
+                            
+                            <!-- Datos Personales -->
+                            <div class="mb-4">
+                                <h4 class="text-primary mb-3">
+                                    <i class="bi bi-person-badge me-2"></i>
+                                    Datos Personales
+                                </h4>
+                                
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="dni" class="form-label">DNI *</label>
+                                        <input type="text" class="form-control" id="dni" pattern="[0-9]{8}" maxlength="8" placeholder="12345678" required>
+                                        <div class="invalid-feedback">
+                                            Ingrese un DNI válido de 8 dígitos.
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <label for="celular" class="form-label">Celular *</label>
+                                        <input type="tel" class="form-control" id="celular" pattern="[0-9]{9}" maxlength="9" placeholder="987654321" required>
+                                        <div class="invalid-feedback">
+                                            Ingrese un número válido de 9 dígitos.
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-12">
+                                        <label for="email" class="form-label">Correo Electrónico *</label>
+                                        <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com" required>
+                                        <div class="invalid-feedback">
+                                            Ingrese un correo electrónico válido.
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-12">
+                                        <label for="direccion" class="form-label">Dirección Actual *</label>
+                                        <textarea class="form-control" id="direccion" rows="2" placeholder="Dirección, Provincia y Región donde vive actualmente" required></textarea>
+                                        <div class="invalid-feedback">
+                                            Complete su dirección actual.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Información Académica -->
+                            <div class="mb-4">
+                                <h4 class="text-primary mb-3">
+                                    <i class="bi bi-mortarboard me-2"></i>
+                                    Información Académica
+                                </h4>
+                                
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="programa" class="form-label">Programa de Estudios *</label>
+                                        <select class="form-select" id="programa" required>
+                                            <option value="">Seleccione su programa</option>
+                                            <option value="diseño_web">Diseño y Programación Web</option>
+                                            <option value="agropecuaria">Producción Agropecuaria</option>
+                                        </select>
+                                        <div class="invalid-feedback">
+                                            Seleccione su programa de estudios.
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <label for="año_secundaria" class="form-label">Año que terminó secundaria *</label>
+                                        <select class="form-select" id="año_secundaria" required>
+                                            <option value="">Seleccione el año</option>
+                                            <option value="2024">2024</option>
+                                            <option value="2023">2023</option>
+                                            <option value="2022">2022</option>
+                                            <option value="2021">2021</option>
+                                            <option value="2020">2020</option>
+                                            <option value="2019">2019</option>
+                                            <option value="2018">2018</option>
+                                            <option value="2017">2017</option>
+                                            <option value="2016">2016</option>
+                                            <option value="2015">2015</option>
+                                            <option value="anterior">Anterior a 2015</option>
+                                        </select>
+                                        <div class="invalid-feedback">
+                                            Seleccione el año que terminó la secundaria.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-cta btn-lg px-5">
+                                    <i class="bi bi-send me-2"></i>
+                                    Enviar Encuesta
+                                </button>
+                                <p class="text-muted mt-3 small">
+                                    <i class="bi bi-shield-check me-1"></i>
+                                    Tus respuestas son confidenciales y nos ayudan a mejorar
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-modern contact-modern">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title" style="color: var(--dark-color);">Contáctanos</h2>
+                <p class="section-subtitle" style="color: var(--gray-600);">
+                    Estamos aquí para resolver todas tus dudas
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Contact Form -->
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="contact-card">
+                        <h3 class="mb-4" style="color: var(--dark-color);">
+                            <i class="bi bi-envelope me-2"></i>
+                            Envíanos un mensaje
+                        </h3>
+                        
+                        <form id="contactForm" class="needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label" style="color: var(--dark-color);">Nombre completo *</label>
+                                    <input type="text" class="form-control form-control-modern" id="nombre" placeholder="Tu nombre completo" required>
+                                    <div class="invalid-feedback">
+                                        Ingresa tu nombre completo.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="email_contacto" class="form-label" style="color: var(--dark-color);">Correo electrónico *</label>
+                                    <input type="email" class="form-control form-control-modern" id="email_contacto" placeholder="tu@correo.com" required>
+                                    <div class="invalid-feedback">
+                                        Ingresa un correo válido.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="telefono" class="form-label" style="color: var(--dark-color);">Teléfono</label>
+                                    <input type="tel" class="form-control form-control-modern" id="telefono" placeholder="987654321">
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label" style="color: var(--dark-color);">Mensaje *</label>
+                                    <textarea class="form-control form-control-modern" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                    <div class="invalid-feedback">
+                                        Escribe tu mensaje.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-cta btn-lg w-100">
+                                        <i class="bi bi-send me-2"></i>
+                                        Enviar Mensaje
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="contact-card h-100">
+                        <h3 class="mb-4" style="color: var(--dark-color);">
+                            <i class="bi bi-info-circle me-2"></i>
+                            Información de contacto
+                        </h3>
+                        
+                        <div class="mb-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="feature-icon me-3" style="width: 40px; height: 40px; font-size: 1rem;">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1" style="color: var(--dark-color);">Dirección</h5>
+                                    <p class="mb-0" style="color: var(--gray-600);">Chupaca-Chongos Bajo, Perú</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="feature-icon me-3" style="width: 40px; height: 40px; font-size: 1rem;">
+                                    <i class="bi bi-telephone"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1" style="color: var(--dark-color);">Teléfono</h5>
+                                    <p class="mb-0" style="color: var(--gray-600);">(064) 481-430</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="feature-icon me-3" style="width: 40px; height: 40px; font-size: 1rem;">
+                                    <i class="bi bi-envelope"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1" style="color: var(--dark-color);">Email</h5>
+                                    <p class="mb-0" style="color: var(--gray-600);">informes@istjcp.edu.pe</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start">
+                                <div class="feature-icon me-3" style="width: 40px; height: 40px; font-size: 1rem;">
+                                    <i class="bi bi-clock"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1" style="color: var(--dark-color);">Horario</h5>
+                                    <p class="mb-1" style="color: var(--gray-600);">Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                                    <p class="mb-0" style="color: var(--gray-600);">Sábados: 8:00 AM - 1:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <h5 class="mb-3" style="color: var(--dark-color);">Síguenos</h5>
+                            <div class="d-flex justify-content-center gap-3">
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-youtube"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="mb-4">
+                        <h4 class="text-white mb-3">
+                            <i class="bi bi-mortarboard-fill me-2"></i>
+                            ISTJCP
+                        </h4>
+                        <p class="text-white opacity-75">
+                            Instituto Superior Tecnológico Público "Jaime Cerrón Palomino" - Formando profesionales de excelencia para el futuro tecnológico del Perú.
+                        </p>
+                    </div>
+                    
+                    <div class="d-flex gap-3">
+                        <a href="#" class="footer-link">
+                            <i class="bi bi-facebook fs-5"></i>
+                        </a>
+                        <a href="#" class="footer-link">
+                            <i class="bi bi-instagram fs-5"></i>
+                        </a>
+                        <a href="#" class="footer-link">
+                            <i class="bi bi-youtube fs-5"></i>
+                        </a>
+                        <a href="#" class="footer-link">
+                            <i class="bi bi-linkedin fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="footer-link">Inicio</a></li>
+                        <li class="mb-2"><a href="#about" class="footer-link">Nosotros</a></li>
+                        <li class="mb-2"><a href="#programs" class="footer-link">Programas</a></li>
+                        <li class="mb-2"><a href="#advantages" class="footer-link">Ventajas</a></li>
+                        <li class="mb-2"><a href="#contact" class="footer-link">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-3">Programas</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#programs" class="footer-link">Diseño y Programación Web</a></li>
+                        <li class="mb-2"><a href="#programs" class="footer-link">Producción Agropecuaria</a></li>
+                        <li class="mb-2"><a href="#survey" class="footer-link">Encuesta Egresados</a></li>
+                        <li class="mb-2"><a href="#contact" class="footer-link">Admisiones 2026</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2 text-white opacity-75">
+                            <i class="bi bi-geo-alt me-2"></i>
+                            Chupaca-Chongos Bajo, Perú
+                        </li>
+                        <li class="mb-2 text-white opacity-75">
+                            <i class="bi bi-telephone me-2"></i>
+                            (064) 481-430
+                        </li>
+                        <li class="mb-2 text-white opacity-75">
+                            <i class="bi bi-envelope me-2"></i>
+                            informes@istjcp.edu.pe
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4 opacity-25">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white opacity-75 mb-0">
+                        &copy; 2024 Instituto Superior Tecnológico Jaime Cerrón Palomino. Todos los derechos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-white opacity-75 mb-0">
+                        Diseñado con <i class="bi bi-heart-fill text-danger"></i> para nuestros estudiantes
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Scripts -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form validation and submission
+        document.addEventListener('DOMContentLoaded', function() {
+            // Contact form
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    if (contactForm.checkValidity()) {
+                        // Show success message
+                        Swal.fire({
+                            icon: 'success',
+                            title: '¡Mensaje enviado!',
+                            text: 'Gracias por contactarnos. Te responderemos pronto.',
+                            confirmButtonColor: '#1e40af'
+                        });
+                        
+                        // Reset form
+                        contactForm.reset();
+                        contactForm.classList.remove('was-validated');
+                    } else {
+                        contactForm.classList.add('was-validated');
+                    }
+                });
+            }
+
+            // Survey form
+            const surveyForm = document.getElementById('surveyForm');
+            if (surveyForm) {
+                surveyForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    if (surveyForm.checkValidity()) {
+                        // Collect form data
+                        const formData = new FormData(surveyForm);
+                        const surveyData = {};
+                        for (let [key, value] of formData.entries()) {
+                            surveyData[key] = value;
+                        }
+                        
+                        // Show success message
+                        Swal.fire({
+                            icon: 'success',
+                            title: '¡Encuesta enviada!',
+                            text: 'Gracias por completar nuestra encuesta. Tu opinión es muy valiosa.',
+                            confirmButtonColor: '#1e40af'
+                        });
+                        
+                        // Reset form
+                        surveyForm.reset();
+                        surveyForm.classList.remove('was-validated');
+                        
+                        // Scroll to top of survey section
+                        document.getElementById('survey').scrollIntoView({ 
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    } else {
+                        surveyForm.classList.add('was-validated');
+                    }
+                });
+            }
+
+            // Real-time validation
+            const forms = document.querySelectorAll('.needs-validation');
+            forms.forEach(form => {
+                const inputs = form.querySelectorAll('input[required], select[required], textarea[required]');
+                inputs.forEach(input => {
+                    input.addEventListener('blur', function() {
+                        if (this.checkValidity()) {
+                            this.classList.remove('is-invalid');
+                            this.classList.add('is-valid');
+                        } else {
+                            this.classList.remove('is-valid');
+                            this.classList.add('is-invalid');
+                        }
+                    });
+                    
+                    input.addEventListener('input', function() {
+                        if (this.classList.contains('is-invalid') && this.checkValidity()) {
+                            this.classList.remove('is-invalid');
+                            this.classList.add('is-valid');
+                        }
+                    });
+                });
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.card-modern, .feature-card, .testimonial-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Counter animation for stats
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            
+            function updateCounter() {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            
+            updateCounter();
+        }
+
+        // Animate stats when they come into view
+        const statsObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const target = parseInt(stat.textContent.replace(/\D/g, ''));
+                        if (target) {
+                            animateCounter(stat, target);
+                        }
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.hero-stats').forEach(stats => {
+            statsObserver.observe(stats);
+        });
+
+        // Parallax effect removed - hero section stays fixed
+
+        // Mobile menu improvements
+        const navbarToggler = document.querySelector('.navbar-toggler');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        
+        if (navbarToggler && navbarCollapse) {
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-link-modern').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navbarCollapse.classList.contains('show')) {
+                        navbarToggler.click();
+                    }
+                });
+            });
+        }
+
+        // Loading animation
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+
+        // Error handling for images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.display = 'none';
+            });
+        });
+    </script>
+
+    <!-- SweetAlert2 for better alerts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Additional CSS for loading state -->
+    <style>
+        body:not(.loaded) {
+            overflow: hidden;
+        }
+
+        body:not(.loaded)::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark-color);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body:not(.loaded)::after {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--accent-color);
+            animation: spin 1s ease-in-out infinite;
+            z-index: 10000;
+            transform: translate(-50%, -50%);
+        }
+
+        @keyframes spin {
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        /* Smooth transitions */
+        * {
+            transition: all 0.3s ease;
+        }
+
+        /* Focus styles for accessibility */
+        .btn:focus,
+        .form-control:focus,
+        .form-select:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 2px;
+        }
+
+        /* Print styles */
+        @media print {
+            .navbar-modern,
+            .footer-modern,
+            .btn {
+                display: none !important;
+            }
+            
+            .section-modern {
+                padding: 1rem 0 !important;
+            }
+        }
+
+        /* High contrast mode */
+        @media (prefers-contrast: high) {
+            .card-modern,
+            .feature-card,
+            .testimonial-card {
+                border: 2px solid var(--dark-color);
+            }
+        }
+
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</body>
+</html>
